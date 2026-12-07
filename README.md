@@ -1,8 +1,10 @@
-# asset-identity-gs1
+<img src="https://raw.githubusercontent.com/arielgiamportone/asset-identity-gs1/main/assets/banner.webp" width="100%" alt="asset-identity-gs1 banner"/>
+
+<p align="center"><b>English</b> · <a href="https://github.com/arielgiamportone/asset-identity-gs1/blob/main/README.es.md">Español</a></p>
 
 **GS1 identity for the physical assets of an inventory: one identity, four equivalent forms, uniqueness without a server.**
 
-[Versión en español](README.es.md) · `pip install asset-identity-gs1` (import `assetid`) · MIT · CI on Python 3.11 and 3.12
+`pip install asset-identity-gs1` (import `assetid`) · MIT · CI on Python 3.11 and 3.12
 
 ```python
 from assetid import Namespace, derive_identity
