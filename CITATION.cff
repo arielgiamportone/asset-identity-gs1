@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: >-
+  Si usás este trabajo, citalo con estos metadatos.
+  If you use this work, please cite it using these metadata.
+type: software
+title: "asset-identity-gs1: GS1 identity for physical inventory assets"
+abstract: >-
+  GIAI, GIAI-96 EPC, GS1 Digital Link, checked aliases, Code128/QR label sheets and RFID ZPL, with offline multi-tenant uniqueness. Clean-room case study.
+authors:
+  - family-names: Giamportone
+    given-names: Ariel Luján
+    orcid: "https://orcid.org/0009-0000-1607-9743"
+version: 0.1.0
+date-released: "2026-11-17"
+license: MIT
+repository-code: "https://github.com/arielgiamportone/asset-identity-gs1"
+keywords:
+  - "GS1"
+  - "GIAI"
+  - "RFID"
+  - "asset management"
+  - "inventory"
